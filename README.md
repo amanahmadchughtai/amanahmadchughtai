@@ -1,6 +1,6 @@
 # Hi, I'm Aman Ahmad Chughtai
 
-BSCS student at the University of South Asia, Lahore. I build working projects with **machine learning, deep learning and automation**, from Arduino hardware up to the app on the screen.
+5th-semester BSCS student at the University of South Asia, Lahore, learning **machine learning, deep learning and automation** by building projects. I use AI tools to help me build, and I'm working on understanding every part in depth.
 
 **Looking for an internship in AI, machine learning or software development** in Lahore. Available from February 2027, afternoons and evenings.
 
@@ -22,10 +22,10 @@ BSCS student at the University of South Asia, Lahore. I build working projects w
 - [Rule-based chatbot](https://github.com/amanahmadchughtai/decodelabs_internship_week1): intent matching with regular expressions and name memory
 - [Iris classification](https://github.com/amanahmadchughtai/decodelabs-internship-week2): K-Nearest Neighbors with feature scaling and a search for the best K
 
-## Tools I use
+## Tools I'm learning and using
 
 **Languages:** Python, C++, JavaScript, SQL  
-**ML and AI:** scikit-learn, PyTorch, LoRA fine-tuning, Ollama  
+**ML and AI:** scikit-learn, PyTorch, Ollama  
 **Other:** Arduino, Flask, Node.js, SQLite, Git, Linux
 
 ## Contact
