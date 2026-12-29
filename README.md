@@ -2,6 +2,8 @@
 
 BSCS student at the University of South Asia, Lahore. I build working projects with **machine learning, deep learning and automation**, from Arduino hardware up to the app on the screen.
 
+**Looking for an internship in AI, machine learning or software development** (on-site in Lahore, hybrid or remote).
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2)](https://www.linkedin.com/in/aman-ahmad-chughtai-103a68417/)
 
 ## Featured projects
@@ -13,7 +15,9 @@ BSCS student at the University of South Asia, Lahore. I build working projects w
 | [**Smart Study Analyzer**](https://github.com/amanahmadchughtai/smart-study-analyzer-system) | Pass/fail prediction web app, with a notebook comparing 10 classifiers | Python, scikit-learn, Flask |
 | [**Bank Queue System**](https://github.com/amanahmadchughtai/bank-queue-management-system) | Token and service queues with undo, using hand-written data structures | C++ |
 
-## Internship tasks (DecodeLabs AI training)
+## Experience
+
+**Artificial Intelligence Intern, DecodeLabs** (May 2026 to July 2026)
 
 - [Rule-based chatbot](https://github.com/amanahmadchughtai/decodelabs_internship_week1): intent matching with regular expressions and name memory
 - [Iris classification](https://github.com/amanahmadchughtai/decodelabs-internship-week2): K-Nearest Neighbors with feature scaling and a search for the best K
@@ -26,4 +30,4 @@ BSCS student at the University of South Asia, Lahore. I build working projects w
 
 ## Contact
 
-Open to internships and collaboration in AI, machine learning and automation. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/aman-ahmad-chughtai-103a68417/).
+The best way to reach me is [LinkedIn](https://www.linkedin.com/in/aman-ahmad-chughtai-103a68417/).
