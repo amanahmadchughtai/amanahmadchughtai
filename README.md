@@ -2,7 +2,7 @@
 
 BSCS student at the University of South Asia, Lahore. I build working projects with **machine learning, deep learning and automation**, from Arduino hardware up to the app on the screen.
 
-**Looking for an internship in AI, machine learning or software development** (on-site in Lahore, hybrid or remote).
+**Looking for an internship in AI, machine learning or software development** in Lahore. Available from February 2027, afternoons and evenings.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2)](https://www.linkedin.com/in/aman-ahmad-chughtai-103a68417/)
 
